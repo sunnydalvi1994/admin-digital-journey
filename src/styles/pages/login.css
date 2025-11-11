@@ -1,0 +1,128 @@
+.login-container {
+  height: 100vh;
+  background: #f9fbfd;
+}
+
+.login-left {
+  /* background: linear-gradient(135deg, #d8f3fc 0%, #eaf7ff 100%); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding: 20px; */
+  overflow: hidden;
+  position: relative;
+  height: 100vh;
+}
+
+.login-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.login-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #ffffff;
+}
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #14b8a666, #3b82f666);
+    animation: gradientShift 10s 
+ease-in-out infinite;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px 35px;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.login-title {
+  font-weight: 600;
+  color: #111827;
+}
+
+.login-subtitle {
+  margin-top: -4px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.signin-heading {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.reset-text {
+  color: #6b7280;
+  cursor: default;
+}
+
+.reset-link {
+  color: #00bcd4;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.signin-btn {
+  margin-top: 24px;
+  background: linear-gradient(90deg, #00bcd4 0%, #1976d2 100%);
+  color: white;
+  text-transform: none;
+  font-weight: 600;
+  height: 44px;
+  border-radius: 8px;
+}
+
+.signin-btn:hover {
+  background: linear-gradient(90deg, #0097a7 0%, #0d47a1 100%);
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #6b7280;
+}
+
+.signup-link {
+  color: #00bcd4;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.footer-text {
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  color: #9ca3af;
+}
+
+.footer-highlight {
+  color: #00bcd4;
+  font-weight: 500;
+}
+
+.footer-links {
+  color: #6b7280;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-left {
+    display: none;
+  }
+
+  .login-card {
+    box-shadow: none;
+    padding: 20px;
+  }
+}

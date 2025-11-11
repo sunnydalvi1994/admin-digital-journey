@@ -1,0 +1,58 @@
+
+.admin-header {
+  background: white !important;
+  /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08) !important; */
+  z-index: 1300 !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.admin-toolbar {
+  min-height: 64px;
+  padding: 0 24px;
+}
+
+.menu-icon {
+  margin-right: 16px;
+  color: rgb(77, 75, 75);
+  transition: transform 0.3s ease;
+}
+
+.menu-icon:hover {
+  /* transform: rotate(90deg); */
+}
+
+.admin-logo {
+  width: 120px;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.admin-logo:hover {
+  transform: scale(1.05) translateY(-2px);
+}
+
+.admin-title {
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 20px;
+}
+.account-icon{
+    height: 32px;
+    width: 32px;
+    background-color: unset;
+    color: gray;
+
+}
+
+@media (max-width: 600px) {
+  .admin-toolbar {
+    padding: 0 16px;
+  }
+
+  .admin-logo {
+    width: 100px;
+    height: 32px;
+  }
+}
